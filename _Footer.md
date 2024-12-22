@@ -1,0 +1,1 @@
+[English](https://github.com/WCY-dt/EasyTransfer/wiki/Navigator) | [简体中文](https://github.com/WCY-dt/EasyTransfer/wiki/导航)
