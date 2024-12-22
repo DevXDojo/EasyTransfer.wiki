@@ -1,0 +1,5 @@
+- [Home](https://github.com/WCY-dt/EasyTransfer/wiki)
+- [English](https://github.com/WCY-dt/EasyTransfer/wiki/Navigator)
+  - Self-Deployment
+    - [Using free services](https://github.com/WCY-dt/EasyTransfer/wiki/Self%E2%80%90deployment-using-free-services)
+    - [Using Docker](https://github.com/WCY-dt/EasyTransfer/wiki/Self%E2%80%90deployment-using-Docker)
