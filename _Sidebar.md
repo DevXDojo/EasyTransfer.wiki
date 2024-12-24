@@ -2,6 +2,8 @@
 
 - [English](https://github.com/WCY-dt/EasyTransfer/wiki/Navigator)
 
+  - [Run and develop locally](https://github.com/WCY-dt/EasyTransfer/wiki/Run-and-develop-locally)
+
   - Self-Deployment
 
     - [Using free services](https://github.com/WCY-dt/EasyTransfer/wiki/Self%E2%80%90deployment-using-free-services)
@@ -9,6 +11,8 @@
     - [Using Docker](https://github.com/WCY-dt/EasyTransfer/wiki/Self%E2%80%90deployment-using-Docker)
 
 - [简体中文](https://github.com/WCY-dt/EasyTransfer/wiki/导航)
+
+  - [本地运行与开发](https://github.com/WCY-dt/EasyTransfer/wiki/本地运行与开发)
 
   - 自行部署
 
