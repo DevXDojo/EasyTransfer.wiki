@@ -10,6 +10,8 @@
 
     - [Using Docker](https://github.com/WCY-dt/EasyTransfer/wiki/Self%E2%80%90deployment-using-Docker)
 
+  - [Deploy TURN server](https://github.com/WCY-dt/EasyTransfer/wiki/Deploy-TURN-server)
+
 - [简体中文](https://github.com/WCY-dt/EasyTransfer/wiki/导航)
 
   - [本地运行与开发](https://github.com/WCY-dt/EasyTransfer/wiki/本地运行与开发)
