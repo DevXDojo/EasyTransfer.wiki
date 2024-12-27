@@ -16,7 +16,7 @@
 
 3. The changes you may need to make to the code include:
 
-   - **IceServers**: modify `iceServers` in [`./client/src/stores/connect.js`](https://github.com/WCY-dt/EasyTransfer/tree/main/client/src/stores/setting.ts) to your own STUN and TURN server addresses;
+   - **IceServers**: modify `iceServers` in [`./client/src/const.ts`](https://github.com/WCY-dt/EasyTransfer/tree/main/client/src/const.ts) to your own STUN and TURN server addresses;
    - **SignalServerUrl**: modify `VITE_SIGNAL_SERVER_URL` in [`./client/.env.production`](https://github.com/WCY-dt/EasyTransfer/tree/main/client/.env.production) to your own signaling server address;
    - You may also need to modify `VITE_SIGNAL_SERVER_URL` in [`./client/.env.development`](https://github.com/WCY-dt/EasyTransfer/tree/main/client/.env.development) to use a different signaling server address in the development environment to avoid conflicts with the production environment.
 
