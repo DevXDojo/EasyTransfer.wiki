@@ -21,3 +21,5 @@
     - [使用免费服务](https://github.com/WCY-dt/EasyTransfer/wiki/使用免费服务自行部署)
 
     - [使用 Docker](https://github.com/WCY-dt/EasyTransfer/wiki/使用-Docker-自行部署)
+
+  - [部署 TURN 服务器](https://github.com/WCY-dt/EasyTransfer/wiki/部署-TURN-服务器)
