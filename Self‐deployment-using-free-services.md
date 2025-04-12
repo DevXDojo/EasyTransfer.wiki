@@ -4,16 +4,6 @@
 
    [![Remix on Glitch](https://cdn.glitch.com/2703baf2-b643-4da7-ab91-7ee2a2d00b5b%2Fremix-button.svg)](https://glitch.com/edit/#!/import/github/WCY-dt/EasyTransfer)
 
-   > You can also choose to use the automated deployment script provided by this project. All you need to do is create a new project in Glitch and run the following command in the project's console:
-   >
-   > ```shell
-   > git config receive.denyCurrentBranch ignore
-   > ```
-   >
-   > Then set up Secrets in GitHub and set `GLITCH_GIT_URL` to the Git URL of your Glitch project.
-   >
-   > Whenever you push code to the `main` branch, GitHub Actions will automatically sync the code to the Glitch project.
-
 3. The changes you may need to make to the code include:
 
    - **IceServers**: modify `iceServers` in [`./client/src/const.ts`](https://github.com/WCY-dt/EasyTransfer/tree/main/client/src/const.ts) to your own STUN and TURN server addresses;
